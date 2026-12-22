@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-app="Bulky_Angular_Front" data-assets="assets/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype index · Bulky Books</title>
+<meta name="description" content="Prototype index · Bulky Books">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="app">
+<header class="shop-header" data-inert-with-drawer>
+<div class="shop-bar">
+<button id="nav-toggle" class="icon-btn show-below-lg" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-menu"/></svg></button>
+<a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a>
+<form class="shop-search" role="search" action="shop.html"><label class="visually-hidden" for="q">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q" name="q" class="input" type="search" placeholder="Search by title or author"></div></form>
+<span class="topbar-spacer"></span>
+<div class="topbar-actions"><a class="btn btn-ghost" href="signin.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user"/></svg><span class="hide-below-lg">Sign in</span><span class="visually-hidden show-below-lg">Sign in</span></a><a class="icon-btn cart-btn" href="cart.html" aria-label="Cart, empty"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cart"/></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon i-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"/></svg><svg class="icon i-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"/></svg></button></div>
+</div>
+<div class="shop-search-row"><form class="" role="search" action="shop.html"><label class="visually-hidden" for="q-m">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q-m" name="q" class="input" type="search" placeholder="Search by title or author"></div></form></div>
+<nav class="shop-cats" aria-label="Categories"><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li><li><a href="shop.html">History</a></li><li><a href="shop.html">Children</a></li><li><a href="shop.html">Self-help</a></li></ul></nav>
+</header>
+<nav id="sidenav" class="sidenav shop-drawer" aria-label="Shop" data-label="Shop menu">
+<div class="drawer-head"><a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a><button class="icon-btn" type="button" data-close-drawer aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"/></svg></button></div>
+<div class="nav-group"><p class="nav-heading">Categories</p><ul class="nav-list"><li><a class="nav-link" href="shop.html"><span>All books</span><span class="nav-count">48</span></a></li><li><a class="nav-link" href="shop.html"><span>Fiction</span><span class="nav-count">12</span></a></li><li><a class="nav-link" href="shop.html"><span>Fantasy</span><span class="nav-count">8</span></a></li><li><a class="nav-link" href="shop.html"><span>Science</span><span class="nav-count">9</span></a></li><li><a class="nav-link" href="shop.html"><span>History</span><span class="nav-count">7</span></a></li><li><a class="nav-link" href="shop.html"><span>Children</span><span class="nav-count">6</span></a></li><li><a class="nav-link" href="shop.html"><span>Self-help</span><span class="nav-count">6</span></a></li></ul></div>
+<div class="nav-group"><p class="nav-heading">Account</p><ul class="nav-list"><li><a class="nav-link" href="signin.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user"/></svg><span>Sign in</span></a></li><li><a class="nav-link" href="register.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user-plus"/></svg><span>Create an account</span></a></li></ul></div>
+</nav><div class="scrim" data-close-drawer></div>
+<main id="main" class="shop-main" tabindex="-1" data-inert-with-drawer style="padding-top:var(--space-5)">
+<div class="page-header"><div><h1>Bulky Books · prototype</h1><p class="page-sub">PORT-77 wave-2 design. Static HTML, no build. Spec: Paca Docs › 04 Design › Wave 2 › UX Spec — Bulky.</p></div></div>
+<div class="panel"><div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table class="table"><thead><tr><th scope="col">Screen</th><th scope="col">What it shows</th></tr></thead><tbody><tr><td><a class="row-link" href="shop.html">Storefront · catalogue</a></td><td>Header with search, categories (drawer below 1024 px) and cart badge; product grid; states.</td></tr><tr><td><a class="row-link" href="product.html">Book details</a></td><td>Price tiers, quantity, Add to cart (signed out → Sign in → back). States incl. not found.</td></tr><tr><td><a class="row-link" href="cart.html">Cart</a></td><td>Quantity steppers, remove, summary. States: with books, empty, error.</td></tr><tr><td><a class="row-link" href="checkout.html">Checkout</a></td><td>Shipping form, simulated payment notice and confirmation, validation.</td></tr><tr><td><a class="row-link" href="order-confirmed.html">Order placed</a></td><td>Confirmation with the order number; cart badge back to empty.</td></tr><tr><td><a class="row-link" href="orders.html">My orders</a></td><td>Status chips, cards on phones. States: loaded, loading, none, error.</td></tr><tr><td><a class="row-link" href="order.html">Order details (customer)</a></td><td>Status timeline, carrier and tracking, lines, address.</td></tr><tr><td><a class="row-link" href="signin.html">Sign in</a></td><td>Demo accounts with one-click fill (demo build), "Invalid email or password".</td></tr><tr><td><a class="row-link" href="register.html">Create an account</a></td><td>Registers a Customer; duplicate email message.</td></tr><tr><td><a class="row-link" href="access-denied.html">Access denied</a></td><td>Shown for /admin routes to Customer and Company users.</td></tr><tr><td><a class="row-link" href="admin/orders.html">Admin · Orders</a></td><td>Admin layout with side navigation. Status filter chips; Employee role sees only Orders.</td></tr><tr><td><a class="row-link" href="admin/order.html">Admin · Order</a></td><td>Status flow actions: approve, process, ship (carrier + tracking), cancel.</td></tr><tr><td><a class="row-link" href="admin/products.html">Admin · Products</a></td><td>Catalogue list with search and category filter.</td></tr><tr><td><a class="row-link" href="admin/product-form.html">Admin · Product form</a></td><td>Cover upload with preview, price tiers, validation.</td></tr><tr><td><a class="row-link" href="admin/categories.html">Admin · Categories</a></td><td>Dialog form; delete refused while the category has products.</td></tr><tr><td><a class="row-link" href="admin/companies.html">Admin · Companies</a></td><td>Dialog form for company details.</td></tr><tr><td><a class="row-link" href="admin/users.html">Admin · Users</a></td><td>Change role (and company), lock/unlock; own Admin role protected.</td></tr></tbody></table></div></div>
+<p class="hint" style="margin-top:var(--space-4)">The dashed "Prototype" bar on a page switches states; it is not part of the UI. The amber pill bottom-right marks where the demo badge goes in the demo build (PORT-34).</p>
+</main>
+<footer class="shop-footer" data-inert-with-drawer><div class="shop-footer-inner">
+<div><h2>Shop</h2><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li></ul></div>
+<div><h2>Your account</h2><ul><li><a href="orders.html">My orders</a></li><li><a href="cart.html">Cart</a></li><li><a href="signin.html">Sign in</a></li></ul></div>
+<div><h2>About this demo</h2><ul><li><a href="https://tamer196.github.io/">Portfolio of Tamer Shamma</a></li><li><a href="https://github.com/tamer196/Bulky_Angular_Front">Front-end code on GitHub</a></li><li><a href="https://github.com/tamer196/Bulky_Angular">API code on GitHub</a></li></ul></div>
+<p class="fine">Bulky Books is a portfolio demo. Titles, authors and prices are invented, and payments are simulated: no card is ever charged.</p>
+</div></footer>
+</div>
+<div class="demo-badge-mock" role="note" aria-label="Placement of the demo badge (demo build only)">Demo · sample data</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<p id="status-live" class="visually-hidden" aria-live="polite"></p>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

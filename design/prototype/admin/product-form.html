@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-app="Bulky_Angular_Front" data-assets="../assets/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit product · Bulky Books admin</title>
+<meta name="description" content="Edit product · Bulky Books admin">
+<meta name="robots" content="noindex">
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../assets/app.css">
+<script src="../assets/theme-init.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="app">
+<header class="topbar" data-inert-with-drawer>
+<button id="nav-toggle" class="icon-btn" type="button" aria-controls="sidenav" aria-expanded="true" aria-label="Collapse navigation"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-menu"/></svg></button>
+<a class="brand" href="orders.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span><small>Admin</small></a>
+<span class="topbar-spacer"></span>
+<div class="topbar-actions"><a class="btn btn-ghost hide-below-lg" href="../shop.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-store"/></svg><span>View shop</span></a><button class="icon-btn theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon i-sun" aria-hidden="true"><use href="../assets/icons.svg#i-sun"/></svg><svg class="icon i-moon" aria-hidden="true"><use href="../assets/icons.svg#i-moon"/></svg></button><details class="menu"><summary aria-label="Account: Rui Costa"><span class="avatar" aria-hidden="true">RC</span><span class="menu-name">Rui Costa</span><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons.svg#i-chevron-down"/></svg></summary><div class="menu-panel"><div class="menu-head"><strong>Rui Costa</strong><span class="muted">Admin</span></div><ul><li><a href="../shop.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-store"/></svg>View shop</a></li><li><button type="button" data-toast="Signed out|"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-logout"/></svg>Sign out</button></li></ul></div></details></div>
+</header>
+<div class="shell">
+<nav id="sidenav" class="sidenav" aria-label="Admin" data-label="Admin navigation">
+<div class="drawer-head"><a class="brand" href="orders.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span><small>Admin</small></a><button class="icon-btn" type="button" data-close-drawer aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-x"/></svg></button></div>
+<div class="nav-group"><p class="nav-heading" id="ng-Sales">Sales</p><ul class="nav-list" aria-labelledby="ng-Sales"><li><a class="nav-link" href="orders.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-receipt"/></svg><span>Orders</span><span class="nav-count">3<span class="visually-hidden"> pending</span></span></a></li><li><a class="nav-link" href="companies.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-building"/></svg><span>Companies</span></a></li></ul></div><div class="nav-group"><p class="nav-heading" id="ng-Catalogue">Catalogue</p><ul class="nav-list" aria-labelledby="ng-Catalogue"><li><a class="nav-link" href="products.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-books"/></svg><span>Products</span></a></li><li><a class="nav-link" href="categories.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-tag"/></svg><span>Categories</span></a></li></ul></div><div class="nav-group"><p class="nav-heading" id="ng-Access">Access</p><ul class="nav-list" aria-labelledby="ng-Access"><li><a class="nav-link" href="users.html"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-users"/></svg><span>Users</span></a></li></ul></div>
+</nav>
+<div class="scrim" data-close-drawer></div>
+<main id="main" tabindex="-1" data-inert-with-drawer><div class="content">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a class="breadcrumb-back" href="products.html"><svg class="icon icon-sm" aria-hidden="true"><use href="../assets/icons.svg#i-chevron-left"/></svg>Products</a><ol><li><a href="orders.html">Admin</a></li><li><a href="products.html">Products</a></li><li><span aria-current="page">Edit</span></li></ol></nav>
+<div class="content-narrow"><div class="page-header"><div><h1>Edit “The Lantern Keeper's Daughter”</h1><p class="page-sub">Fields are required unless marked optional.</p></div></div>
+<form class="form" data-validate data-success-href="products.html" aria-label="Product details">
+<div class="error-summary" tabindex="-1" hidden role="alert"><h2><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg">There are problems</span></h2><ul></ul></div>
+<section class="form-section"><h2>Book</h2><div class="form-grid form-grid-2">
+<div class="field span-2"><label class="label" for="title">Title</label><input class="input" type="text" value="The Lantern Keeper's Daughter" id="title" name="title" required aria-describedby="title-error" data-error="Enter the title" ><p class="field-error" id="title-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="author">Author</label><input class="input" type="text" value="Mara Ellison" id="author" name="author" required aria-describedby="author-error" data-error="Enter the author" ><p class="field-error" id="author-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="isbn">ISBN</label><span class="hint" id="isbn-hint">10 or 13 digits; hyphens are fine.</span><input class="input" type="text" value="978-0-00-100001-1" id="isbn" name="isbn" required aria-describedby="isbn-hint isbn-error" data-error="Enter the ISBN" ><p class="field-error" id="isbn-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="category">Category</label><select class="select" id="category" name="category" required aria-describedby="category-error" data-error="Choose a category" ><option value="">Choose a category</option><option value="Fiction" selected>Fiction</option><option value="Fantasy">Fantasy</option><option value="Science">Science</option><option value="History">History</option><option value="Children">Children</option><option value="Self-help">Self-help</option></select><p class="field-error" id="category-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field span-2"><label class="label" for="description">Description<span class="opt">Optional</span></label><textarea class="textarea" rows="4" id="description" name="description" aria-describedby="description-error" >A lighthouse keeper's daughter inherits a ledger of every ship her father ever saved, and one entry that should not exist.</textarea><p class="field-error" id="description-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+</div></section>
+<section class="form-section"><h2>Prices</h2><p class="form-intro">Customers pay the tier price for the number of copies of this book in their order.</p><div class="form-grid form-grid-2">
+<div class="field"><label class="label" for="list">List price ($)</label><input class="input" type="number" value="30.00" id="list" name="list" required aria-describedby="list-error" data-error="Enter the list price" data-min="1" data-error-min="Price must be at least $1" inputmode="decimal" ><p class="field-error" id="list-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="p1">Price for 1–49 ($)</label><input class="input" type="number" value="24.00" id="p1" name="p1" required aria-describedby="p1-error" data-error="Enter the price for 1–49 copies" data-min="1" data-error-min="Price must be at least $1" inputmode="decimal" ><p class="field-error" id="p1-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="p50">Price for 50–99 ($)</label><input class="input" type="number" value="22.00" id="p50" name="p50" required aria-describedby="p50-error" data-error="Enter the price for 50–99 copies" data-min="1" data-error-min="Price must be at least $1" inputmode="decimal" ><p class="field-error" id="p50-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="p100">Price for 100+ ($)</label><input class="input" type="number" value="20.00" id="p100" name="p100" required aria-describedby="p100-error" data-error="Enter the price for 100 or more copies" data-min="1" data-error-min="Price must be at least $1" inputmode="decimal" ><p class="field-error" id="p100-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+</div></section>
+<section class="form-section"><h2>Cover image</h2><div class="dropzone"><div class="cover cover-a" style="font-size:.55rem" aria-hidden="true"><span class="cover-title">The Lantern Keeper's Daughter</span></div><div style="display:grid;gap:var(--space-2)"><label class="label" for="cover">Upload a new cover <span class="opt">Optional</span></label><span class="hint" id="cover-hint">JPG or PNG, portrait (2:3). The preview updates when you pick a file. No cover: the shop shows a title card like this one.</span><input id="cover" type="file" accept="image/jpeg,image/png" aria-describedby="cover-hint cover-error"><p class="field-error" id="cover-error" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-alert"/></svg><span class="msg">Choose a JPG or PNG image</span></p></div></div></section>
+<div class="form-actions"><button class="btn btn-danger-text" type="button"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#i-trash"/></svg><span>Delete product</span></button><a class="btn btn-secondary" href="products.html">Cancel</a><button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span><span class="lbl">Save changes</span></button></div>
+</form></div>
+</div></main>
+</div>
+</div>
+<div class="demo-badge-mock" role="note" aria-label="Placement of the demo badge (demo build only)">Demo · sample data</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<p id="status-live" class="visually-hidden" aria-live="polite"></p>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

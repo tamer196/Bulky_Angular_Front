@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-app="Bulky_Angular_Front" data-assets="assets/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Daughter · Bulky Books</title>
+<meta name="description" content="The Lantern Keeper's Daughter · Bulky Books">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="app">
+<header class="shop-header" data-inert-with-drawer>
+<div class="shop-bar">
+<button id="nav-toggle" class="icon-btn show-below-lg" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-menu"/></svg></button>
+<a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a>
+<form class="shop-search" role="search" action="shop.html"><label class="visually-hidden" for="q">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q" name="q" class="input" type="search" placeholder="Search by title or author"></div></form>
+<span class="topbar-spacer"></span>
+<div class="topbar-actions"><a class="btn btn-ghost" href="signin.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user"/></svg><span class="hide-below-lg">Sign in</span><span class="visually-hidden show-below-lg">Sign in</span></a><a class="icon-btn cart-btn" href="cart.html" aria-label="Cart, empty"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cart"/></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon i-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"/></svg><svg class="icon i-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"/></svg></button></div>
+</div>
+<div class="shop-search-row"><form class="" role="search" action="shop.html"><label class="visually-hidden" for="q-m">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q-m" name="q" class="input" type="search" placeholder="Search by title or author"></div></form></div>
+<nav class="shop-cats" aria-label="Categories"><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html" aria-current="page">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li><li><a href="shop.html">History</a></li><li><a href="shop.html">Children</a></li><li><a href="shop.html">Self-help</a></li></ul></nav>
+</header>
+<nav id="sidenav" class="sidenav shop-drawer" aria-label="Shop" data-label="Shop menu">
+<div class="drawer-head"><a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a><button class="icon-btn" type="button" data-close-drawer aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"/></svg></button></div>
+<div class="nav-group"><p class="nav-heading">Categories</p><ul class="nav-list"><li><a class="nav-link" href="shop.html"><span>All books</span><span class="nav-count">48</span></a></li><li><a class="nav-link" href="shop.html" aria-current="page"><span>Fiction</span><span class="nav-count">12</span></a></li><li><a class="nav-link" href="shop.html"><span>Fantasy</span><span class="nav-count">8</span></a></li><li><a class="nav-link" href="shop.html"><span>Science</span><span class="nav-count">9</span></a></li><li><a class="nav-link" href="shop.html"><span>History</span><span class="nav-count">7</span></a></li><li><a class="nav-link" href="shop.html"><span>Children</span><span class="nav-count">6</span></a></li><li><a class="nav-link" href="shop.html"><span>Self-help</span><span class="nav-count">6</span></a></li></ul></div>
+<div class="nav-group"><p class="nav-heading">Account</p><ul class="nav-list"><li><a class="nav-link" href="signin.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user"/></svg><span>Sign in</span></a></li><li><a class="nav-link" href="register.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user-plus"/></svg><span>Create an account</span></a></li></ul></div>
+</nav><div class="scrim" data-close-drawer></div>
+<main id="main" class="shop-main" tabindex="-1" data-inert-with-drawer style="padding-top:var(--space-5)">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a class="breadcrumb-back" href="shop.html"><svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons.svg#i-chevron-left"/></svg>Fiction</a><ol><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><span aria-current="page">The Lantern Keeper's Daughter</span></li></ol></nav>
+<div id="pd" data-state="ready" data-loading-text="Loading book…"><div data-show="ready">
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:var(--space-6);align-items:start">
+<div style="max-width:20rem;width:100%;font-size:1.4rem"><div class="cover cover-a" aria-hidden="true"><span class="cover-title">The Lantern Keeper's Daughter</span><span class="cover-author">Mara Ellison</span></div></div>
+<div style="display:grid;gap:var(--space-4)">
+<div><p><span class="chip chip-accent">Fiction</span></p><h1 style="font-size:var(--font-size-page-title);margin-top:var(--space-2)">The Lantern Keeper's Daughter</h1><p class="muted" style="margin-top:var(--space-1)">by Mara Ellison</p></div>
+<p><span class="price" style="font-size:1.5rem">$24.00</span><span class="price-list"><span class="visually-hidden">List price </span>$30.00</span></p>
+<table class="tiers"><caption class="visually-hidden">Price per copy by quantity</caption><thead><tr><th scope="col">Quantity</th><th scope="col">Price per copy</th></tr></thead><tbody><tr><td>1–49</td><td>$24.00</td></tr><tr><td>50–99</td><td>$22.00</td></tr><tr><td>100 or more</td><td>$20.00</td></tr></tbody></table>
+<form style="display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:flex-end" onsubmit="location.href='signin.html?returnUrl=product';return false">
+<div class="field"><label class="label" for="qty">Quantity</label><div class="stepper"><button class="icon-btn" type="button" data-step="-1" aria-label="Decrease quantity"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-minus"/></svg></button><input id="qty" type="number" inputmode="numeric" min="1" max="1000" value="1"><button class="icon-btn" type="button" data-step="1" aria-label="Increase quantity"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-plus"/></svg></button></div></div>
+<button class="btn btn-primary" type="submit"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cart"/></svg><span>Add to cart</span></button>
+</form>
+<p class="hint">Signed out: Add to cart opens Sign in and comes back to this book.</p>
+<dl class="dl"><dt>ISBN</dt><dd class="mono">978-0-00-100001-1</dd><dt>Author</dt><dd>Mara Ellison</dd><dt>Category</dt><dd>Fiction</dd></dl>
+<section aria-labelledby="desc-h"><h2 id="desc-h" class="section-title" style="font-size:var(--font-size-h3)">Description</h2><p style="max-width:40rem">A lighthouse keeper's daughter inherits a ledger of every ship her father ever saved, and one entry that should not exist. A quiet mystery about memory, debt and the sea.</p></section>
+</div></div></div>
+<div data-show="loading"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:var(--space-6)"><span class="skeleton" style="aspect-ratio:2/3;height:auto;max-width:20rem"></span><div style="display:grid;gap:1rem;align-content:start"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span></div></div></div>
+<div data-show="empty"><div class="panel"><div class="state"><span class="state-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg></span><h2>Book not found</h2><p>This book may have been removed from the shop, or the link is wrong.</p><a class="btn btn-secondary" href="shop.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-left"/></svg><span>Back to all books</span></a></div></div></div>
+<div data-show="error"><div class="panel"><div class="state state-error"><span class="state-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-alert"/></svg></span><h2>This book couldn't load</h2><p>Something went wrong on our side. Try again in a moment.</p><button class="btn btn-secondary" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-refresh"/></svg><span>Try again</span></button></div></div></div>
+</div>
+<div class="proto-bar" data-target="#pd" aria-label="Prototype controls"><strong>Prototype · show state:</strong><button type="button" data-set-state="ready">Loaded</button><button type="button" data-set-state="loading">Loading</button><button type="button" data-set-state="empty">Not found</button><button type="button" data-set-state="error">Error</button><span>(not part of the UI)</span></div>
+</main>
+<footer class="shop-footer" data-inert-with-drawer><div class="shop-footer-inner">
+<div><h2>Shop</h2><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li></ul></div>
+<div><h2>Your account</h2><ul><li><a href="orders.html">My orders</a></li><li><a href="cart.html">Cart</a></li><li><a href="signin.html">Sign in</a></li></ul></div>
+<div><h2>About this demo</h2><ul><li><a href="https://tamer196.github.io/">Portfolio of Tamer Shamma</a></li><li><a href="https://github.com/tamer196/Bulky_Angular_Front">Front-end code on GitHub</a></li><li><a href="https://github.com/tamer196/Bulky_Angular">API code on GitHub</a></li></ul></div>
+<p class="fine">Bulky Books is a portfolio demo. Titles, authors and prices are invented, and payments are simulated: no card is ever charged.</p>
+</div></footer>
+</div>
+<div class="demo-badge-mock" role="note" aria-label="Placement of the demo badge (demo build only)">Demo · sample data</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<p id="status-live" class="visually-hidden" aria-live="polite"></p>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
