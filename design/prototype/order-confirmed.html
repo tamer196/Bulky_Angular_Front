@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-app="Bulky_Angular_Front" data-assets="assets/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order placed · Bulky Books</title>
+<meta name="description" content="Order placed · Bulky Books">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="app">
+<header class="shop-header" data-inert-with-drawer>
+<div class="shop-bar">
+<button id="nav-toggle" class="icon-btn show-below-lg" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-menu"/></svg></button>
+<a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a>
+<form class="shop-search" role="search" action="shop.html"><label class="visually-hidden" for="q">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q" name="q" class="input" type="search" placeholder="Search by title or author"></div></form>
+<span class="topbar-spacer"></span>
+<div class="topbar-actions"><details class="menu"><summary aria-label="Account: Maya Brooks"><span class="avatar" aria-hidden="true">MB</span><span class="menu-name hide-below-lg">Maya Brooks</span><svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons.svg#i-chevron-down"/></svg></summary><div class="menu-panel"><div class="menu-head"><strong>Maya Brooks</strong><span class="muted">Customer</span></div><ul><li><a href="orders.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-receipt"/></svg>My orders</a></li><li><button type="button" data-toast="Signed out|"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-logout"/></svg>Sign out</button></li></ul></div></details><a class="icon-btn cart-btn" href="cart.html" aria-label="Cart, empty"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cart"/></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon i-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"/></svg><svg class="icon i-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"/></svg></button></div>
+</div>
+<div class="shop-search-row"><form class="" role="search" action="shop.html"><label class="visually-hidden" for="q-m">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q-m" name="q" class="input" type="search" placeholder="Search by title or author"></div></form></div>
+<nav class="shop-cats" aria-label="Categories"><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li><li><a href="shop.html">History</a></li><li><a href="shop.html">Children</a></li><li><a href="shop.html">Self-help</a></li></ul></nav>
+</header>
+<nav id="sidenav" class="sidenav shop-drawer" aria-label="Shop" data-label="Shop menu">
+<div class="drawer-head"><a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a><button class="icon-btn" type="button" data-close-drawer aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"/></svg></button></div>
+<div class="nav-group"><p class="nav-heading">Categories</p><ul class="nav-list"><li><a class="nav-link" href="shop.html"><span>All books</span><span class="nav-count">48</span></a></li><li><a class="nav-link" href="shop.html"><span>Fiction</span><span class="nav-count">12</span></a></li><li><a class="nav-link" href="shop.html"><span>Fantasy</span><span class="nav-count">8</span></a></li><li><a class="nav-link" href="shop.html"><span>Science</span><span class="nav-count">9</span></a></li><li><a class="nav-link" href="shop.html"><span>History</span><span class="nav-count">7</span></a></li><li><a class="nav-link" href="shop.html"><span>Children</span><span class="nav-count">6</span></a></li><li><a class="nav-link" href="shop.html"><span>Self-help</span><span class="nav-count">6</span></a></li></ul></div>
+<div class="nav-group"><p class="nav-heading">Account</p><ul class="nav-list"><li><a class="nav-link" href="orders.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-receipt"/></svg><span>My orders</span></a></li></ul></div>
+</nav><div class="scrim" data-close-drawer></div>
+<main id="main" class="shop-main" tabindex="-1" data-inert-with-drawer style="padding-top:var(--space-5)">
+<div class="panel" style="max-width:40rem;margin:var(--space-5) auto 0"><div class="state"><span class="state-icon" style="background:var(--color-success-soft);color:var(--color-success-text)"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check-circle"/></svg></span><h1 style="font-size:var(--font-size-page-title)">Thank you. Your order is placed.</h1><p>Order number <strong class="num" style="color:var(--color-text)">10043</strong> · $90.00 · 4 books. You can follow its status in My orders.</p><div class="page-actions" style="justify-content:center"><a class="btn btn-primary" href="order.html">View order</a><a class="btn btn-secondary" href="shop.html">Continue shopping</a></div></div></div>
+</main>
+<footer class="shop-footer" data-inert-with-drawer><div class="shop-footer-inner">
+<div><h2>Shop</h2><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li></ul></div>
+<div><h2>Your account</h2><ul><li><a href="orders.html">My orders</a></li><li><a href="cart.html">Cart</a></li><li><a href="signin.html">Sign in</a></li></ul></div>
+<div><h2>About this demo</h2><ul><li><a href="https://tamer196.github.io/">Portfolio of Tamer Shamma</a></li><li><a href="https://github.com/tamer196/Bulky_Angular_Front">Front-end code on GitHub</a></li><li><a href="https://github.com/tamer196/Bulky_Angular">API code on GitHub</a></li></ul></div>
+<p class="fine">Bulky Books is a portfolio demo. Titles, authors and prices are invented, and payments are simulated: no card is ever charged.</p>
+</div></footer>
+</div>
+<div class="demo-badge-mock" role="note" aria-label="Placement of the demo badge (demo build only)">Demo · sample data</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<p id="status-live" class="visually-hidden" aria-live="polite"></p>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

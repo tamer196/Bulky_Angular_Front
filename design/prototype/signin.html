@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-app="Bulky_Angular_Front" data-assets="assets/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Bulky Books</title>
+<meta name="description" content="Sign in · Bulky Books">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="app">
+<header class="shop-header" data-inert-with-drawer>
+<div class="shop-bar">
+<button id="nav-toggle" class="icon-btn show-below-lg" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-menu"/></svg></button>
+<a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a>
+<form class="shop-search" role="search" action="shop.html"><label class="visually-hidden" for="q">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q" name="q" class="input" type="search" placeholder="Search by title or author"></div></form>
+<span class="topbar-spacer"></span>
+<div class="topbar-actions"><a class="btn btn-ghost" href="signin.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user"/></svg><span class="hide-below-lg">Sign in</span><span class="visually-hidden show-below-lg">Sign in</span></a><a class="icon-btn cart-btn" href="cart.html" aria-label="Cart, empty"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cart"/></svg></a><button class="icon-btn theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon i-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"/></svg><svg class="icon i-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"/></svg></button></div>
+</div>
+<div class="shop-search-row"><form class="" role="search" action="shop.html"><label class="visually-hidden" for="q-m">Search books</label><div class="input-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><input id="q-m" name="q" class="input" type="search" placeholder="Search by title or author"></div></form></div>
+<nav class="shop-cats" aria-label="Categories"><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li><li><a href="shop.html">History</a></li><li><a href="shop.html">Children</a></li><li><a href="shop.html">Self-help</a></li></ul></nav>
+</header>
+<nav id="sidenav" class="sidenav shop-drawer" aria-label="Shop" data-label="Shop menu">
+<div class="drawer-head"><a class="brand" href="shop.html"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-book"/></svg></span><span>Bulky Books</span></a><button class="icon-btn" type="button" data-close-drawer aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"/></svg></button></div>
+<div class="nav-group"><p class="nav-heading">Categories</p><ul class="nav-list"><li><a class="nav-link" href="shop.html"><span>All books</span><span class="nav-count">48</span></a></li><li><a class="nav-link" href="shop.html"><span>Fiction</span><span class="nav-count">12</span></a></li><li><a class="nav-link" href="shop.html"><span>Fantasy</span><span class="nav-count">8</span></a></li><li><a class="nav-link" href="shop.html"><span>Science</span><span class="nav-count">9</span></a></li><li><a class="nav-link" href="shop.html"><span>History</span><span class="nav-count">7</span></a></li><li><a class="nav-link" href="shop.html"><span>Children</span><span class="nav-count">6</span></a></li><li><a class="nav-link" href="shop.html"><span>Self-help</span><span class="nav-count">6</span></a></li></ul></div>
+<div class="nav-group"><p class="nav-heading">Account</p><ul class="nav-list"><li><a class="nav-link" href="signin.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user"/></svg><span>Sign in</span></a></li><li><a class="nav-link" href="register.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-user-plus"/></svg><span>Create an account</span></a></li></ul></div>
+</nav><div class="scrim" data-close-drawer></div>
+<main id="main" class="shop-main" tabindex="-1" data-inert-with-drawer style="padding-top:var(--space-5)">
+<div class="auth-card"><div class="alert" style="margin-bottom:var(--space-4)"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-info"/></svg><div>Sign in to add books to your cart. You'll come back to the book afterwards.</div></div>
+<div class="panel panel-body" style="display:grid;gap:var(--space-4)"><h1 style="font-size:var(--font-size-page-title)">Sign in</h1>
+<div class="alert alert-danger" role="alert" id="bad" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-alert"/></svg><div><strong>Invalid email or password</strong>Check both and try again.</div></div>
+<form class="form" style="gap:var(--space-4)" data-validate data-success-href="product.html" aria-label="Sign in">
+<div class="field"><label class="label" for="email">Email</label><input class="input" type="email" value="" id="email" name="email" required aria-describedby="email-error" data-error="Enter your email address" data-error-format="Enter an email address like name@example.com" autocomplete="username" ><p class="field-error" id="email-error" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<div class="field"><label class="label" for="password">Password</label><input class="input" type="password" value="" id="password" name="password" required aria-describedby="password-error" data-error="Enter your password" autocomplete="current-password" ><p class="field-error" id="password-error" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-alert"/></svg><span class="msg"></span></p></div>
+<button class="btn btn-primary btn-block" type="submit" data-busy="Signing in…"><span class="spinner" aria-hidden="true"></span><span class="lbl">Sign in</span></button>
+</form>
+<p style="font-size:var(--font-size-small)">New here? <a href="register.html">Create an account</a></p>
+</div>
+<section class="panel panel-body demo-creds" aria-labelledby="demo-h" style="margin-top:var(--space-4)"><h2 id="demo-h" style="font-size:var(--font-size-h3)">Demo accounts</h2><p class="hint">Demo build only (PORT-34). Each fills the form; then select Sign in.</p><ul><li><span><strong>Customer</strong><span class="cell-sub">customer@example.com</span></span><button class="btn btn-secondary" type="button" data-fill="customer@example.com|DemoPass#1|Customer">Use<span class="visually-hidden"> the Customer account</span></button></li><li><span><strong>Company</strong><span class="cell-sub">company@example.com</span></span><button class="btn btn-secondary" type="button" data-fill="company@example.com|DemoPass#1|Company">Use<span class="visually-hidden"> the Company account</span></button></li><li><span><strong>Employee</strong><span class="cell-sub">employee@example.com</span></span><button class="btn btn-secondary" type="button" data-fill="employee@example.com|DemoPass#1|Employee">Use<span class="visually-hidden"> the Employee account</span></button></li><li><span><strong>Admin</strong><span class="cell-sub">admin@example.com</span></span><button class="btn btn-secondary" type="button" data-fill="admin@example.com|DemoPass#1|Admin">Use<span class="visually-hidden"> the Admin account</span></button></li></ul></section>
+</div>
+<div class="proto-bar" aria-label="Prototype controls"><strong>Prototype:</strong><button type="button" onclick="document.getElementById('bad').hidden=false">Show “Invalid email or password”</button><span>(not part of the UI)</span></div>
+</main>
+<footer class="shop-footer" data-inert-with-drawer><div class="shop-footer-inner">
+<div><h2>Shop</h2><ul><li><a href="shop.html">All books</a></li><li><a href="shop.html">Fiction</a></li><li><a href="shop.html">Fantasy</a></li><li><a href="shop.html">Science</a></li></ul></div>
+<div><h2>Your account</h2><ul><li><a href="orders.html">My orders</a></li><li><a href="cart.html">Cart</a></li><li><a href="signin.html">Sign in</a></li></ul></div>
+<div><h2>About this demo</h2><ul><li><a href="https://tamer196.github.io/">Portfolio of Tamer Shamma</a></li><li><a href="https://github.com/tamer196/Bulky_Angular_Front">Front-end code on GitHub</a></li><li><a href="https://github.com/tamer196/Bulky_Angular">API code on GitHub</a></li></ul></div>
+<p class="fine">Bulky Books is a portfolio demo. Titles, authors and prices are invented, and payments are simulated: no card is ever charged.</p>
+</div></footer>
+</div>
+<div class="demo-badge-mock" role="note" aria-label="Placement of the demo badge (demo build only)">Demo · sample data</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<p id="status-live" class="visually-hidden" aria-live="polite"></p>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
